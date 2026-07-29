@@ -1,0 +1,51 @@
+[33m>[39m Building...
+[32m√[39m Building...
+[35mBrowser bundles[39m     
+[1mInitial chunk files[22m [2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mpolyfills.js[39m        [2m | [22m[2mpolyfills[22m                [2m | [22m [36m89.77 kB[39m[2m | [22m
+[32mstyles.css[39m          [2m | [22m[2mstyles[22m                   [2m | [22m [36m26.10 kB[39m[2m | [22m
+[32mmain.js[39m             [2m | [22m[2mmain[22m                     [2m | [22m  [36m4.14 kB[39m[2m | [22m
+[32mchunk-CZJLB7T5.js[39m   [2m | [22m[2m-[22m                        [2m | [22m  [36m1.08 kB[39m[2m | [22m
+
+[1m [22m                   [2m | [22m[1mInitial total[22m            [2m | [22m[1m121.09 kB[22m
+
+[1mLazy chunk files[22m    [2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mchunk-JTRABR4R.js[39m   [2m | [22m[2mhome-component[22m           [2m | [22m [36m56.32 kB[39m[2m | [22m
+[32mchunk-37V52F35.js[39m   [2m | [22m[2mproperty-detail-component[22m[2m | [22m [36m39.20 kB[39m[2m | [22m
+[32mchunk-NAF56EF5.js[39m   [2m | [22m[2mresources-component[22m      [2m | [22m [36m38.06 kB[39m[2m | [22m
+[32mchunk-EDQO6TSQ.js[39m   [2m | [22m[2mlistings-component[22m       [2m | [22m [36m27.64 kB[39m[2m | [22m
+[32mchunk-FITTVAPV.js[39m   [2m | [22m[2mabout-component[22m          [2m | [22m [36m26.74 kB[39m[2m | [22m
+[32mchunk-UT64VM4Y.js[39m   [2m | [22m[2msite-layout-component[22m    [2m | [22m [36m23.81 kB[39m[2m | [22m
+[32mchunk-BZCG7WKV.js[39m   [2m | [22m[2mcontact-component[22m        [2m | [22m [36m22.38 kB[39m[2m | [22m
+[32mchunk-4SGMHNWR.js[39m   [2m | [22m[2mservices-component[22m       [2m | [22m [36m15.77 kB[39m[2m | [22m
+[32mchunk-ATAH4WMT.js[39m   [2m | [22m[2mlegal-component[22m          [2m | [22m [36m11.99 kB[39m[2m | [22m
+[32mchunk-ESNWQAIN.js[39m   [2m | [22m[2m-[22m                        [2m | [22m  [36m4.18 kB[39m[2m | [22m
+
+
+[35mServer bundles[39m      
+[1mInitial chunk files[22m [2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mpolyfills.server.mjs[39m[2m | [22m[2mpolyfills.server[22m         [2m | [22m[36m567.98 kB[39m[2m | [22m
+[32mchunk-7X7IQPTM.mjs[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m4.60 kB[39m[2m | [22m
+[32mserver.mjs[39m          [2m | [22m[2mserver[22m                   [2m | [22m  [36m1.42 kB[39m[2m | [22m
+[32mchunk-XZXRA2IB.mjs[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m1.11 kB[39m[2m | [22m
+[32mmain.server.mjs[39m     [2m | [22m[2mmain.server[22m              [2m | [22m[36m831 bytes[39m[2m | [22m
+
+[1mLazy chunk files[22m    [2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mchunk-RAZLICEQ.mjs[39m  [2m | [22m[2mhome-component[22m           [2m | [22m [36m56.36 kB[39m[2m | [22m
+[32mchunk-T3T5R2IR.mjs[39m  [2m | [22m[2mproperty-detail-component[22m[2m | [22m [36m39.24 kB[39m[2m | [22m
+[32mchunk-ACO7NWNF.mjs[39m  [2m | [22m[2mresources-component[22m      [2m | [22m [36m38.09 kB[39m[2m | [22m
+[32mchunk-LMB3NVTV.mjs[39m  [2m | [22m[2mlistings-component[22m       [2m | [22m [36m27.67 kB[39m[2m | [22m
+[32mchunk-QOXJV3UF.mjs[39m  [2m | [22m[2mabout-component[22m          [2m | [22m [36m26.77 kB[39m[2m | [22m
+[32mchunk-5Q2H46UV.mjs[39m  [2m | [22m[2msite-layout-component[22m    [2m | [22m [36m23.84 kB[39m[2m | [22m
+[32mchunk-DLX5NYNE.mjs[39m  [2m | [22m[2mcontact-component[22m        [2m | [22m [36m22.41 kB[39m[2m | [22m
+[32mchunk-I5EN2BMO.mjs[39m  [2m | [22m[2mservices-component[22m       [2m | [22m [36m15.80 kB[39m[2m | [22m
+[32mchunk-MBSQDYDQ.mjs[39m  [2m | [22m[2mlegal-component[22m          [2m | [22m [36m12.03 kB[39m[2m | [22m
+[32mchunk-MDY4X6AG.mjs[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m4.21 kB[39m[2m | [22m
+
+Application bundle generation complete. [16.921 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+[2m3:33:07 pm[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m Re-optimizing dependencies because vite config has changed
+[2m3:33:07 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4200[22m/[39m

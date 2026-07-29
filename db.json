@@ -1,0 +1,190 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Arjun Sharma",
+      "email": "admin@hindavicabs.com",
+      "password": "Admin@123",
+      "role": "Super Admin",
+      "status": "Active"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-1052",
+      "employee": "Priya Nair",
+      "initials": "PN",
+      "route": "Hinjewadi → Pune Airport",
+      "driver": "Suresh Patil",
+      "vehicle": "MH 12 AB 4582",
+      "time": "10:30 AM",
+      "status": "On Trip",
+      "fare": 840
+    },
+    {
+      "id": "BK-1051",
+      "employee": "Rahul Mehta",
+      "initials": "RM",
+      "route": "Baner → Magarpatta",
+      "driver": "Vikram Singh",
+      "vehicle": "MH 14 KT 7291",
+      "time": "09:45 AM",
+      "status": "Completed",
+      "fare": 620
+    },
+    {
+      "id": "BK-1050",
+      "employee": "Sneha Joshi",
+      "initials": "SJ",
+      "route": "Wakad → Kharadi",
+      "driver": "Amit Jadhav",
+      "vehicle": "MH 12 QW 1145",
+      "time": "09:15 AM",
+      "status": "Scheduled",
+      "fare": 710
+    },
+    {
+      "id": "BK-1049",
+      "employee": "Karan Malhotra",
+      "initials": "KM",
+      "route": "Aundh → Yerwada",
+      "driver": "Deepak Kumar",
+      "vehicle": "MH 14 PR 8832",
+      "time": "08:30 AM",
+      "status": "Cancelled",
+      "fare": 480
+    },
+    {
+      "id": "BK-1048",
+      "employee": "Meera Iyer",
+      "initials": "MI",
+      "route": "Pashan → Viman Nagar",
+      "driver": "Ravi More",
+      "vehicle": "MH 12 LK 5520",
+      "time": "08:00 AM",
+      "status": "Completed",
+      "fare": 550
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 1,
+      "vehicleNumber": "MH 12 AB 4582",
+      "type": "Sedan",
+      "brand": "Maruti Suzuki",
+      "model": "Dzire",
+      "capacity": 4,
+      "fuelType": "CNG",
+      "vendor": "Hindavi Fleet",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "vehicleNumber": "MH 14 KT 7291",
+      "type": "SUV",
+      "brand": "Toyota",
+      "model": "Innova",
+      "capacity": 6,
+      "fuelType": "Diesel",
+      "vendor": "City Cabs",
+      "status": "Active"
+    }
+  ],
+  "drivers": [
+    {
+      "id": 1,
+      "name": "Suresh Patil",
+      "mobile": "9876543210",
+      "license": "MH1420150012345",
+      "vendor": "Hindavi Fleet",
+      "experience": 8,
+      "status": "On Duty"
+    },
+    {
+      "id": 2,
+      "name": "Vikram Singh",
+      "mobile": "9876501234",
+      "license": "MH1220180056789",
+      "vendor": "City Cabs",
+      "experience": 6,
+      "status": "On Duty"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "employeeId": "EMP-1001",
+      "name": "Priya Nair",
+      "department": "Finance",
+      "email": "priya@company.com",
+      "shift": "General",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "employeeId": "EMP-1002",
+      "name": "Rahul Mehta",
+      "department": "Technology",
+      "email": "rahul@company.com",
+      "shift": "Morning",
+      "status": "Active"
+    }
+  ],
+  "vendors": [
+    {
+      "id": 1,
+      "name": "Hindavi Fleet",
+      "contactPerson": "Mahesh Patil",
+      "mobile": "9822001122",
+      "gst": "27ABCDE1234F1Z5",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "City Cabs",
+      "contactPerson": "Rakesh Shah",
+      "mobile": "9822003344",
+      "gst": "27FGHIJ5678K1Z2",
+      "status": "Active"
+    }
+  ],
+  "policies": [
+    {
+      "id": 1,
+      "name": "Standard Employee Travel",
+      "maximumDistance": 80,
+      "maximumFare": 2500,
+      "autoApproval": true,
+      "status": "Active"
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "Super Admin",
+      "users": 1
+    },
+    {
+      "id": 2,
+      "name": "Dispatcher",
+      "users": 8
+    },
+    {
+      "id": 3,
+      "name": "HR",
+      "users": 4
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Booking awaiting approval",
+      "time": "5 minutes ago"
+    },
+    {
+      "id": 2,
+      "title": "Vehicle insurance expires soon",
+      "time": "1 hour ago"
+    }
+  ]
+}
